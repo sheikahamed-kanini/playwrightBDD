@@ -1,0 +1,19 @@
+{
+  "name": "trainingbdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "bdd-gen": "bddgen",
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.41.2",
+    "@types/node": "^25.5.0",
+    "playwright-bdd": "^8.5.0"
+  }
+}
